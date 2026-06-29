@@ -119,3 +119,7 @@ npm run test:watch
 - `npm run lint` - Run oxlint
 - `npm run test` - Run tests once
 - `npm run test:watch` - Run tests in watch mode
+
+## Submission
+
+See [SUBMISSION.md](./SUBMISSION.md) for step-by-step instructions to complete all three submissions (deploy, GitHub + Drive ZIP, screen recording).
